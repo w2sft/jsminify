@@ -1,0 +1,60 @@
+{
+  "name": "jshaman-jsminify",
+  "version": "1.24.5",
+  "description": "JShaman-JSMinify — a fast JavaScript minifier with ES5–ES2022 output targets, CLI, Node API and build-tool plugins.",
+  "main": "index.js",
+  "bin": {
+    "jshaman-jsminify": "bin/jsminify.js",
+    "jsminify": "bin/jsminify.js"
+  },
+  "files": [
+    "index.js",
+    "core.js",
+    "lib/",
+    "bin/",
+    "integrations/",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "javascript",
+    "minify",
+    "minifier",
+    "minification",
+    "compress",
+    "compressor",
+    "uglify",
+    "terser",
+    "es5",
+    "es2015",
+    "source-map",
+    "webpack",
+    "rollup",
+    "vite"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=12"
+  },
+  "dependencies": {
+    "@babel/generator": "^7.28.3",
+    "@babel/parser": "^7.28.4",
+    "@babel/standalone": "^7.28.0",
+    "@babel/traverse": "^7.28.4",
+    "@babel/types": "^7.28.4"
+  },
+  "devDependencies": {
+    "@jridgewell/trace-mapping": "^0.3.31",
+    "esbuild": "^0.21.5"
+  },
+  "author": {
+    "name": "JShaman-JSMinify contributors",
+    "url": "https://www.jshaman.com/jsminify/"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "homepage": "https://jshaman-jsminify.github.io/"
+}
